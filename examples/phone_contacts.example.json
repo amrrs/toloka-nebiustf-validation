@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Sample Participant",
+    "phone": "+1-555-0100",
+    "timezone": "America/New_York",
+    "segment": "B2B trial user",
+    "consent_to_contact": true
+  }
+]

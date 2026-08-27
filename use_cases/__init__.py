@@ -1,0 +1,1 @@
+"""Standalone enterprise cookbook recipes."""

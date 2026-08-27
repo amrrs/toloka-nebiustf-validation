@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-08-19",
+  "input": "velocity-print-low-quality.png",
+  "nebius_output": {
+    "invoice_number": null,
+    "issue_date": null,
+    "vendor_name": "Velocity Print & Mail",
+    "total_amount": 2148.75,
+    "currency": "USD",
+    "confidence": 0.8,
+    "decision": "escalate_to_human"
+  },
+  "tendem": {
+    "task_id": "9c370bfd-15cd-43ea-add5-394bd0341ccb",
+    "quote_usd": 3.0,
+    "status": "completed",
+    "human_output": {
+      "invoice_number": null,
+      "issue_date": null,
+      "vendor_name": "Velocity Print & Mail",
+      "total_amount": null,
+      "currency": "USD",
+      "notes": "Invoice number and issue date are hidden behind the PAID stamp and the total is too blurred to confirm. The expert preserved nulls instead of guessing."
+    }
+  }
+}

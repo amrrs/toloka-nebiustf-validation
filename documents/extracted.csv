@@ -1,0 +1,2 @@
+file,invoice_number,issue_date,vendor_name,total_amount,currency,confidence,source,notes
+velocity-print-low-quality.png,,,Velocity Print & Mail,,USD,1.0,tendem-human,"Invoice number and issue date are hidden behind the PAID stamp and the total is too blurred to confirm; the expert preserved nulls instead of guessing."
